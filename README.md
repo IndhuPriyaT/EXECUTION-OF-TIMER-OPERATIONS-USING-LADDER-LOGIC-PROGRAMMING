@@ -1,10 +1,10 @@
 # EXECUTION-OF-TIMER-OPERATIONS-USING-LADDER-LOGIC-PROGRAMMING
 
 
- #### NAME :
- #### REGISTER NUMBER :
- #### DEPARTMENT 
- #### YEAR 
+ #### NAME : Indhu Priya.T
+ #### REGISTER NUMBER : 212224110024
+ #### DEPARTMENT : BE CSE(IOT)
+ #### YEAR : III
 
  
 # Aim:
@@ -82,6 +82,13 @@ Retentive Timer: The output should turn on after the accumulated time reaches th
 
 # Simulation Screenshots 
 
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/80c00efd-36b8-429c-8d9f-b7e9a02b7fe4" />
+
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/d355af61-878f-4c4e-beed-f285bd161ca4" />
+
+
+
+
 
 
 
@@ -100,4 +107,3 @@ Retentive Timer: The output should turn on after the accumulated time reaches th
 The ladder logic programs for ON-delay, OFF-delay, and Retentive timers were successfully implemented and tested.
 The observed outputs matched the expected behavior of each type of timer, demonstrating the correct functioning of timer operations in PLC ladder logic.
 The experiment confirms the practical application of timers in controlling process sequences and managing time-dependent operations in industrial automation.
-
